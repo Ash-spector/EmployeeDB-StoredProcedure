@@ -15,13 +15,14 @@
         <p>
             Name :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
             <asp:TextBox ID="TextBox2" runat="server"></asp:TextBox>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
         </p>
         <p>
             Address :&nbsp;&nbsp;&nbsp;
             <asp:TextBox ID="TextBox3" runat="server"></asp:TextBox>
         </p>
         <p>
-            Salary :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            Salary :&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
             <asp:TextBox ID="TextBox4" runat="server"></asp:TextBox>
         </p>
         <p>
@@ -29,15 +30,19 @@
             <asp:TextBox ID="TextBox5" runat="server"></asp:TextBox>
         </p>
         <p>
-            &nbsp;</p>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<asp:ListBox ID="ListBox1" runat="server" AutoPostBack="True" Width="192px" OnSelectedIndexChanged="ListBox1_SelectedIndexChanged"></asp:ListBox>
+&nbsp;</p>
         <p>
-            <asp:Button ID="Button2" runat="server" Font-Bold="True" Font-Size="Medium" OnClick="Button2_Click" Text="Save" />
 &nbsp;
-            <asp:Button ID="Button3" runat="server" Font-Bold="True" Font-Size="Medium" Text="Update" />
-&nbsp;
-            <asp:Button ID="Button4" runat="server" Font-Bold="True" Font-Size="Medium" Text="Delete" />
+            &nbsp;
+            &nbsp;&nbsp;
+            <asp:Button ID="Button1" runat="server" Font-Bold="True" Font-Size="Medium" ForeColor="#00CC00" OnClick="Button1_Click" Text="Save" />
 &nbsp;&nbsp;
-            <asp:Button ID="Button5" runat="server" Font-Bold="True" Font-Size="Medium" Text="Display " />
+            <asp:Button ID="Button2" runat="server" Font-Bold="True" Font-Size="Medium" OnClick="Button2_Click" Text="Update" />
+&nbsp;
+            <asp:Button ID="Button3" runat="server" Font-Bold="True" Font-Size="Medium" ForeColor="#FF3300" Text="Delete" />
+&nbsp;
+            <asp:Button ID="Button4" runat="server" Font-Bold="True" Font-Size="Medium" ForeColor="#0099CC" OnClick="Button4_Click" Text="Display" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
         </p>
     </form>
