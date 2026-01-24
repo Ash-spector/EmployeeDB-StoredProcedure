@@ -40,7 +40,7 @@
 &nbsp;&nbsp;
             <asp:Button ID="Button2" runat="server" Font-Bold="True" Font-Size="Medium" OnClick="Button2_Click" Text="Update" />
 &nbsp;
-            <asp:Button ID="Button3" runat="server" Font-Bold="True" Font-Size="Medium" ForeColor="#FF3300" Text="Delete" />
+            <asp:Button ID="Button3" runat="server" Font-Bold="True" Font-Size="Medium" ForeColor="#FF3300" Text="Delete" OnClick="Button3_Click" />
 &nbsp;
             <asp:Button ID="Button4" runat="server" Font-Bold="True" Font-Size="Medium" ForeColor="#0099CC" OnClick="Button4_Click" Text="Display" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
